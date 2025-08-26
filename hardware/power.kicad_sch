@@ -3006,7 +3006,7 @@
 				(hide yes)
 			)
 		)
-		(property "DIGIKEY Part #" ""
+		(property "DIGIKEY Part #" "F6094-ND"
 			(at 91.44 107.95 90)
 			(effects
 				(font
@@ -3165,7 +3165,7 @@
 				(hide yes)
 			)
 		)
-		(property "DIGIKEY Part #" ""
+		(property "DIGIKEY Part #" "4878-BAT46WCT-ND"
 			(at 99.06 120.65 90)
 			(effects
 				(font
@@ -3484,7 +3484,7 @@
 				(hide yes)
 			)
 		)
-		(property "DIGIKEY Part #" ""
+		(property "DIGIKEY Part #" "RMCF0805FT270RCT-ND"
 			(at 227.33 105.41 0)
 			(effects
 				(font
@@ -3719,7 +3719,7 @@
 				(hide yes)
 			)
 		)
-		(property "DIGIKEY Part #" ""
+		(property "DIGIKEY Part #" "475-LGR971-KN-1CT-ND"
 			(at 227.33 97.79 90)
 			(effects
 				(font
@@ -3879,7 +3879,7 @@
 				(hide yes)
 			)
 		)
-		(property "DIGIKEY Part #" ""
+		(property "DIGIKEY Part #" "RMCF0805FT270RCT-ND"
 			(at 246.38 82.55 0)
 			(effects
 				(font
@@ -4011,6 +4011,15 @@
 			)
 		)
 		(property "LCSC" ""
+			(at 204.47 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DIGIKEY Part #" "AZ1117CH-3.3TRG1DICT-ND"
 			(at 204.47 71.12 0)
 			(effects
 				(font
@@ -4221,7 +4230,7 @@
 				(hide yes)
 			)
 		)
-		(property "DIGIKEY Part #" ""
+		(property "DIGIKEY Part #" "475-LGR971-KN-1CT-ND"
 			(at 246.38 74.93 90)
 			(effects
 				(font
@@ -4357,7 +4366,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Screw_Terminal_01x02"
+		(property "Value" "TB007-508-02BE"
 			(at 72.39 119.3799 0)
 			(effects
 				(font
@@ -4421,6 +4430,15 @@
 			)
 		)
 		(property "LCSC" ""
+			(at 74.93 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DIGIKEY Part #" "102-6203-ND"
 			(at 74.93 116.84 0)
 			(effects
 				(font
@@ -4757,7 +4775,7 @@
 				(hide yes)
 			)
 		)
-		(property "DIGIKEY Part #" ""
+		(property "DIGIKEY Part #" "600-UCLAMP3061P.TNTCT-ND"
 			(at 107.95 119.38 0)
 			(effects
 				(font
@@ -4914,7 +4932,7 @@
 				(hide yes)
 			)
 		)
-		(property "DIGIKEY Part #" ""
+		(property "DIGIKEY Part #" "535-ASPI-6045S-120M-TCT-ND"
 			(at 148.59 107.95 90)
 			(effects
 				(font
@@ -5072,7 +5090,7 @@
 				(hide yes)
 			)
 		)
-		(property "DIGIKEY Part #" ""
+		(property "DIGIKEY Part #" "945-2201-ND"
 			(at 179.07 107.95 0)
 			(effects
 				(font
@@ -5283,6 +5301,15 @@
 				(hide yes)
 			)
 		)
+		(property "DIGIKEY Part #" "1276-3047-1-ND"
+			(at 212.09 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "6892c2cf-3a3f-4be0-b63c-9959adec9428")
 		)
@@ -5381,6 +5408,15 @@
 			)
 		)
 		(property "LCSC" ""
+			(at 233.68 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DIGIKEY Part #" "1276-3047-1-ND"
 			(at 233.68 77.47 0)
 			(effects
 				(font
@@ -5511,7 +5547,7 @@
 				(hide yes)
 			)
 		)
-		(property "DIGIKEY Part #" ""
+		(property "DIGIKEY Part #" "5399-1N5819WSCT-ND"
 			(at 114.3 71.12 0)
 			(effects
 				(font

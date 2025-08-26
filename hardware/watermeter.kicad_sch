@@ -5981,16 +5981,16 @@
 		)
 		(uuid "830fd2ae-c9b3-4d7e-b28f-83815a3470ee")
 	)
-	(text "ToDo:\nОпроводяване наново с 1мм писти за 3.3v и 5V\nЕвентуално смяна на стабилизатора за 3.3V\nПодпиране с електролитни или танталови кондензатори на Dc-Dc и модул"
+	(text "ToDo: \nWeak pull-up on IO8\nButton on IO9 to GND for first boot\nTest points"
 		(exclude_from_sim no)
-		(at 181.61 172.212 0)
+		(at 181.61 173.228 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "e9e5b99b-c5e1-4dc7-8a57-8d38fbc08825")
+		(uuid "e566433a-6122-4fac-8043-04ae68ff4fa6")
 	)
 	(text "DHT21/DS18B20"
 		(exclude_from_sim no)
@@ -9636,7 +9636,7 @@
 				(hide yes)
 			)
 		)
-		(property "DIGIKEY Part #" ""
+		(property "DIGIKEY Part #" "RMCF0805FT15R0CT-ND"
 			(at 193.04 91.44 0)
 			(effects
 				(font
@@ -9842,6 +9842,15 @@
 				(hide yes)
 			)
 		)
+		(property "DIGIKEY Part #" "RMCF0805FT22R0CT-ND"
+			(at 88.9 80.01 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "1db31892-4c46-4f96-81e6-2019a5a61053")
 		)
@@ -9942,7 +9951,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4k7"
+		(property "Value" "4.7K"
 			(at 254 36.8299 0)
 			(effects
 				(font
@@ -10014,6 +10023,15 @@
 				(hide yes)
 			)
 		)
+		(property "DIGIKEY Part #" "YAG3738CT-ND"
+			(at 251.46 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "d822a99f-6007-4663-8b37-c59aa0771984")
 		)
@@ -10046,7 +10064,7 @@
 				)
 			)
 		)
-		(property "Value" "SRD-05VDC-SL-C"
+		(property "Value" "TB007-508-03BE"
 			(at 276.86 98.6098 0)
 			(effects
 				(font
@@ -10135,7 +10153,7 @@
 				(hide yes)
 			)
 		)
-		(property "DIGIKEY Part #" ""
+		(property "DIGIKEY Part #" "102-6204-ND"
 			(at 275.59 105.41 0)
 			(effects
 				(font
@@ -10606,7 +10624,7 @@
 				(hide yes)
 			)
 		)
-		(property "DIGIKEY Part #" ""
+		(property "DIGIKEY Part #" "475-LGR971-KN-1CT-ND"
 			(at 185.42 83.82 90)
 			(effects
 				(font
@@ -10766,7 +10784,7 @@
 				(hide yes)
 			)
 		)
-		(property "DIGIKEY Part #" ""
+		(property "DIGIKEY Part #" "738-RMCF0805FG10K0CT-ND"
 			(at 125.73 43.18 0)
 			(effects
 				(font
@@ -10972,6 +10990,15 @@
 				(hide yes)
 			)
 		)
+		(property "DIGIKEY Part #" "4878-1N4148WSCT-ND"
+			(at 110.49 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "29a3531b-f809-490f-9442-1863809cd10c")
 		)
@@ -11096,7 +11123,7 @@
 				(hide yes)
 			)
 		)
-		(property "DIGIKEY Part #" ""
+		(property "DIGIKEY Part #" "738-RMCF0805FG10K0CT-ND"
 			(at 217.17 107.95 0)
 			(effects
 				(font
@@ -11257,7 +11284,7 @@
 				(hide yes)
 			)
 		)
-		(property "DIGIKEY Part #" ""
+		(property "DIGIKEY Part #" "CKN12221-1-ND"
 			(at 118.11 52.07 90)
 			(effects
 				(font
@@ -11583,7 +11610,7 @@
 				)
 			)
 		)
-		(property "Value" "Screw_Terminal_01x03"
+		(property "Value" "TB007-508-03BE"
 			(at 85.09 116.84 0)
 			(effects
 				(font
@@ -11654,6 +11681,15 @@
 				(hide yes)
 			)
 		)
+		(property "DIGIKEY Part #" "102-6204-ND"
+			(at 85.09 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "3"
 			(uuid "d0588e48-21df-44e7-a2bd-8fc6eec33608")
 		)
@@ -11691,7 +11727,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4k7"
+		(property "Value" "4.7K"
 			(at 241.3 38.0999 0)
 			(effects
 				(font
@@ -11763,6 +11799,15 @@
 				(hide yes)
 			)
 		)
+		(property "DIGIKEY Part #" "YAG3738CT-ND"
+			(at 238.76 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "22887dd3-eda9-41f4-b02a-16c8651590a7")
 		)
@@ -11796,7 +11841,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Screw_Terminal_01x02"
+		(property "Value" "TB007-508-02BE"
 			(at 196.85 124.4599 0)
 			(effects
 				(font
@@ -11868,6 +11913,15 @@
 				(hide yes)
 			)
 		)
+		(property "DIGIKEY Part #" "102-6203-ND"
+			(at 194.31 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "724758e7-c05e-435f-bead-75d407feac10")
 		)
@@ -11902,7 +11956,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "5k1"
+		(property "Value" "5.1K"
 			(at 68.58 96.5199 0)
 			(effects
 				(font
@@ -11966,6 +12020,15 @@
 			)
 		)
 		(property "LCSC" ""
+			(at 66.04 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DIGIKEY Part #" "311-5.10KCRCT-ND"
 			(at 66.04 95.25 0)
 			(effects
 				(font
@@ -12164,7 +12227,7 @@
 				(hide yes)
 			)
 		)
-		(property "DIGIKEY Part #" ""
+		(property "DIGIKEY Part #" "738-RMCF0805FG1K00CT-ND"
 			(at 128.27 172.72 0)
 			(effects
 				(font
@@ -12868,7 +12931,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Conn_01x08_Pin"
+		(property "Value" "TB007-508-08BE"
 			(at 280.67 57.1499 0)
 			(effects
 				(font
@@ -12932,6 +12995,15 @@
 			)
 		)
 		(property "LCSC" ""
+			(at 279.4 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DIGIKEY Part #" "102-6209-ND"
 			(at 279.4 54.61 0)
 			(effects
 				(font
@@ -13057,6 +13129,15 @@
 			)
 		)
 		(property "LCSC" ""
+			(at 144.78 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DIGIKEY Part #" "TLP2361(TPLECT-ND"
 			(at 144.78 181.61 0)
 			(effects
 				(font
@@ -13195,7 +13276,7 @@
 				(hide yes)
 			)
 		)
-		(property "DIGIKEY Part #" ""
+		(property "DIGIKEY Part #" "RMCF0805FT270RCT-ND"
 			(at 185.42 91.44 0)
 			(effects
 				(font
@@ -13331,6 +13412,15 @@
 			)
 		)
 		(property "LCSC" ""
+			(at 76.2 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DIGIKEY Part #" "497-5235-1-ND"
 			(at 76.2 80.01 0)
 			(effects
 				(font
@@ -13475,7 +13565,7 @@
 				(hide yes)
 			)
 		)
-		(property "DIGIKEY Part #" ""
+		(property "DIGIKEY Part #" "738-RMCF0805FG1K00CT-ND"
 			(at 261.62 110.49 0)
 			(effects
 				(font
@@ -13958,7 +14048,7 @@
 				(hide yes)
 			)
 		)
-		(property "DIGIKEY Part #" ""
+		(property "DIGIKEY Part #" "3147-B1701NB--20D000114U1930CT-ND"
 			(at 193.04 83.82 90)
 			(effects
 				(font
@@ -14338,6 +14428,15 @@
 				(hide yes)
 			)
 		)
+		(property "DIGIKEY Part #" "1727-5142-1-ND"
+			(at 38.1 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "05fc9cbd-d38c-4aaa-a62a-9381edf44fd3")
 		)
@@ -14375,7 +14474,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4k7"
+		(property "Value" "4.7K"
 			(at 260.35 40.6399 0)
 			(effects
 				(font
@@ -14439,6 +14538,15 @@
 			)
 		)
 		(property "LCSC" ""
+			(at 257.81 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DIGIKEY Part #" "YAG3738CT-ND"
 			(at 257.81 39.37 0)
 			(effects
 				(font
@@ -14571,7 +14679,7 @@
 				(hide yes)
 			)
 		)
-		(property "DIGIKEY Part #" ""
+		(property "DIGIKEY Part #" "RMCF0805FT2K00CT-ND"
 			(at 261.62 118.11 0)
 			(effects
 				(font
@@ -14639,7 +14747,7 @@
 				)
 			)
 		)
-		(property "Value" "SRD-05VDC-SL-C"
+		(property "Value" "TB007-508-03BE"
 			(at 237.49 107.4998 0)
 			(effects
 				(font
@@ -14728,7 +14836,7 @@
 				(hide yes)
 			)
 		)
-		(property "DIGIKEY Part #" ""
+		(property "DIGIKEY Part #" "102-6204-ND"
 			(at 236.22 114.3 0)
 			(effects
 				(font
@@ -15006,7 +15114,7 @@
 				(hide yes)
 			)
 		)
-		(property "DIGIKEY Part #" ""
+		(property "DIGIKEY Part #" "1965-ESP32-C6-MINI-1-N4CT-ND"
 			(at 165.1 67.31 0)
 			(effects
 				(font
@@ -15339,6 +15447,15 @@
 				(hide yes)
 			)
 		)
+		(property "DIGIKEY Part #" "1727-5142-1-ND"
+			(at 91.44 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "c6ed5cc6-d21d-4f9a-9782-ffb8346bbad7")
 		)
@@ -15446,6 +15563,15 @@
 				(hide yes)
 			)
 		)
+		(property "DIGIKEY Part #" "4878-1N4148WSCT-ND"
+			(at 54.61 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "d33262fd-3d67-453f-bf37-33a0dea933c7")
 		)
@@ -15480,7 +15606,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "5k1"
+		(property "Value" "5.1K"
 			(at 20.32 99.0599 0)
 			(effects
 				(font
@@ -15544,6 +15670,15 @@
 			)
 		)
 		(property "LCSC" ""
+			(at 17.78 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DIGIKEY Part #" "311-5.10KCRCT-ND"
 			(at 17.78 97.79 0)
 			(effects
 				(font
@@ -15652,7 +15787,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4k7"
+		(property "Value" "4.7K"
 			(at 185.42 118.1099 0)
 			(effects
 				(font
@@ -15716,6 +15851,15 @@
 			)
 		)
 		(property "LCSC" ""
+			(at 182.88 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DIGIKEY Part #" "YAG3738CT-ND"
 			(at 182.88 116.84 0)
 			(effects
 				(font
@@ -15890,7 +16034,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4k7"
+		(property "Value" "4.7K"
 			(at 247.65 41.9099 0)
 			(effects
 				(font
@@ -15954,6 +16098,15 @@
 			)
 		)
 		(property "LCSC" ""
+			(at 245.11 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DIGIKEY Part #" "YAG3738CT-ND"
 			(at 245.11 40.64 0)
 			(effects
 				(font
@@ -16125,6 +16278,15 @@
 			)
 		)
 		(property "LCSC" ""
+			(at 110.49 128.27 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DIGIKEY Part #" "AZ942-1CT-5DE"
 			(at 110.49 128.27 90)
 			(effects
 				(font
@@ -16309,7 +16471,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4k7"
+		(property "Value" "4.7K"
 			(at 166.37 177.7999 0)
 			(effects
 				(font
@@ -16373,6 +16535,15 @@
 			)
 		)
 		(property "LCSC" ""
+			(at 163.83 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DIGIKEY Part #" "YAG3738CT-ND"
 			(at 163.83 176.53 0)
 			(effects
 				(font
@@ -16570,6 +16741,15 @@
 			)
 		)
 		(property "LCSC" ""
+			(at 156.21 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DIGIKEY Part #" "1276-3063-1-ND"
 			(at 156.21 31.75 0)
 			(effects
 				(font
@@ -16911,6 +17091,15 @@
 				(hide yes)
 			)
 		)
+		(property "DIGIKEY Part #" "TLP2361(TPLECT-ND"
+			(at 163.83 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "5"
 			(uuid "f978182f-e6cf-4e85-a579-3c18f12123cf")
 		)
@@ -17152,7 +17341,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Screw_Terminal_01x02"
+		(property "Value" "TB007-508-02BE"
 			(at 123.19 184.404 0)
 			(effects
 				(font
@@ -17217,6 +17406,15 @@
 		)
 		(property "LCSC" ""
 			(at 128.27 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DIGIKEY Part #" "102-6203-ND"
+			(at 128.27 163.83 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17390,7 +17588,7 @@
 				)
 			)
 		)
-		(property "Value" "Screw_Terminal_01x03"
+		(property "Value" "TB007-508-03BE"
 			(at 29.21 116.84 0)
 			(effects
 				(font
@@ -17453,6 +17651,15 @@
 			)
 		)
 		(property "LCSC" ""
+			(at 29.21 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DIGIKEY Part #" "102-6204-ND"
 			(at 29.21 123.19 0)
 			(effects
 				(font
@@ -17559,6 +17766,15 @@
 			)
 		)
 		(property "LCSC" ""
+			(at 88.9 82.55 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DIGIKEY Part #" "RMCF0805FT22R0CT-ND"
 			(at 88.9 82.55 90)
 			(effects
 				(font
@@ -17787,6 +18003,15 @@
 				(hide yes)
 			)
 		)
+		(property "DIGIKEY Part #" "664-12402012E212ACT-ND"
+			(at 41.91 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "B7"
 			(uuid "cfd0baf4-d419-444b-8c63-ca08948d6f3b")
 		)
@@ -17926,6 +18151,15 @@
 			)
 		)
 		(property "LCSC" ""
+			(at 54.61 128.27 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DIGIKEY Part #" "AZ942-1CT-5DE"
 			(at 54.61 128.27 90)
 			(effects
 				(font
