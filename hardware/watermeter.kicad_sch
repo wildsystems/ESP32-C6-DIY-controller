@@ -8,6 +8,202 @@
 		(rev "4")
 	)
 	(lib_symbols
+		(symbol "#inventree:RES SMD 620 OHM 0.1% 1/8W 0805"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "620R"
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "0805"
+				(at -1.778 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_1" "Susumu"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MPN_1" "RG2012P-621-B-T5"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier_1_1" "DigiKey"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "SPN_1_1" "408-RG2012P-621-B-T5CT-ND"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "InvenTree" "45"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Part URL" "http://inventree.wildsystems.eu/part/45/"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Tolerance" "±0.1% %"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Rated Power" "1/8W"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Temperature Range" "-55~155°C"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "0805"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "RES SMD 620 OHM 0.1% 1/8W 0805_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "RES SMD 620 OHM 0.1% 1/8W 0805_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:Conn_01x08_Pin"
 			(pin_names
 				(offset 1.016)
@@ -1545,6 +1741,293 @@
 					)
 					(fill
 						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "MyParts:PogoPgm"
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 1.27 8.89 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PogoPgm"
+				(at 1.27 -8.89 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "MyFootprints:PogoPgm"
+				(at 1.27 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.tag-connect.com/wp-content/uploads/bsk-pdf-manager/2019/12/TC2030-IDC-NL-Datasheet-Rev-B.pdf"
+				(at 1.27 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Pogo connector pins"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "Debug plug-of-nails"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "*TC2030*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "PogoPgm_1_1"
+				(rectangle
+					(start -2.54 7.62)
+					(end 5.08 -7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(circle
+					(center -0.762 -5.842)
+					(radius 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 2.54)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 0 -2.54)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 1.27 5.842)
+					(radius 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 2.54)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 0)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -2.54)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 3.302 -5.842)
+					(radius 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 2.54 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -2.54 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
 					)
 				)
 			)
@@ -6594,7 +7077,7 @@
 	)
 	(rectangle
 		(start 19.05 160.02)
-		(end 58.42 194.31)
+		(end 43.18 194.31)
 		(stroke
 			(width 0)
 			(type dash)
@@ -6603,6 +7086,18 @@
 			(type none)
 		)
 		(uuid e0758a51-754f-4723-ba0f-0fb8de580cc0)
+	)
+	(rectangle
+		(start 63.5 160.02)
+		(end 88.9 194.31)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid f0cd59ef-8da8-4112-b5f6-9edd77332342)
 	)
 	(text "NTC inputs"
 		(exclude_from_sim no)
@@ -6646,7 +7141,7 @@
 	)
 	(text "External connector"
 		(exclude_from_sim no)
-		(at 41.402 159.004 0)
+		(at 28.194 158.75 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6673,6 +7168,16 @@
 			)
 		)
 		(uuid "830fd2ae-c9b3-4d7e-b28f-83815a3470ee")
+	)
+	(text "Programming"
+		(exclude_from_sim no)
+		(at 72.644 158.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "914c92d7-7568-42fd-9629-0f46c8c97b67")
 	)
 	(text "DHT21/DS18B20"
 		(exclude_from_sim no)
@@ -7520,6 +8025,16 @@
 	)
 	(wire
 		(pts
+			(xy 82.55 175.26) (xy 87.63 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2fceb2ed-0cdd-4e2c-8a50-5ae7a6eb65ef")
+	)
+	(wire
+		(pts
 			(xy 270.51 138.43) (xy 270.51 146.05)
 		)
 		(stroke
@@ -7547,6 +8062,16 @@
 			(type default)
 		)
 		(uuid "351c20bc-efe0-45a8-aa32-02d7aed51439")
+	)
+	(wire
+		(pts
+			(xy 64.77 177.8) (xy 69.85 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38acd4fa-03ff-47c3-a491-bcf9cab5d45c")
 	)
 	(wire
 		(pts
@@ -7597,6 +8122,16 @@
 			(type default)
 		)
 		(uuid "3a582fa1-270d-4567-b0b7-0cb9db351bf7")
+	)
+	(wire
+		(pts
+			(xy 64.77 172.72) (xy 69.85 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c7d217f-6c6f-4842-bf42-1e8a16544e85")
 	)
 	(wire
 		(pts
@@ -7660,7 +8195,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 167.64) (xy 52.07 167.64)
+			(xy 27.94 167.64) (xy 36.83 167.64)
 		)
 		(stroke
 			(width 0)
@@ -8770,6 +9305,16 @@
 	)
 	(wire
 		(pts
+			(xy 64.77 175.26) (xy 69.85 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6179aea-5654-4813-ace9-ddc391454da1")
+	)
+	(wire
+		(pts
 			(xy 81.28 59.69) (xy 15.24 59.69)
 		)
 		(stroke
@@ -8890,7 +9435,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 170.18) (xy 48.26 170.18)
+			(xy 27.94 170.18) (xy 36.83 170.18)
 		)
 		(stroke
 			(width 0)
@@ -9180,6 +9725,16 @@
 	)
 	(wire
 		(pts
+			(xy 82.55 177.8) (xy 87.63 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c74a0a52-25c7-49b3-b358-a7eaef43b58a")
+	)
+	(wire
+		(pts
 			(xy 180.34 74.93) (xy 182.88 74.93)
 		)
 		(stroke
@@ -9300,7 +9855,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 175.26) (xy 40.64 175.26)
+			(xy 27.94 175.26) (xy 36.83 175.26)
 		)
 		(stroke
 			(width 0)
@@ -9320,7 +9875,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 172.72) (xy 44.45 172.72)
+			(xy 27.94 172.72) (xy 36.83 172.72)
 		)
 		(stroke
 			(width 0)
@@ -9610,6 +10165,16 @@
 	)
 	(wire
 		(pts
+			(xy 87.63 172.72) (xy 82.55 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f68d864d-bac4-4fde-929b-e9c83cc98164")
+	)
+	(wire
+		(pts
 			(xy 231.14 139.7) (xy 231.14 152.4)
 		)
 		(stroke
@@ -9667,6 +10232,16 @@
 			(justify left bottom)
 		)
 		(uuid "055b1ee7-877e-4f91-b2ca-239d5833b982")
+	)
+	(label "RXD0"
+		(at 64.77 175.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "07569d69-080f-45e8-944a-fe39082e5757")
 	)
 	(label "USB_D_N"
 		(at 104.14 80.01 180)
@@ -9780,6 +10355,16 @@
 		)
 		(uuid "3052a76b-d826-4559-9e6c-cc65b9cbc0db")
 	)
+	(label "GND"
+		(at 87.63 172.72 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "397623b0-8d01-46e4-9b06-d8f758f1e682")
+	)
 	(label "IO0"
 		(at 144.78 52.07 0)
 		(effects
@@ -9831,6 +10416,16 @@
 				(justify left)
 			)
 		)
+	)
+	(label "IO9"
+		(at 87.63 177.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3f2a7c74-f099-48fb-9565-4de887d93830")
 	)
 	(label "IO8"
 		(at 144.78 72.39 0)
@@ -9892,6 +10487,16 @@
 			(justify left bottom)
 		)
 		(uuid "4b57e17f-816a-4cf5-aa28-2b410f8aafd2")
+	)
+	(label "EN"
+		(at 64.77 177.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4c502ffc-8d2f-4ebc-998c-f2a2eadae2fb")
 	)
 	(label "IO3"
 		(at 212.09 26.67 0)
@@ -10189,6 +10794,16 @@
 		)
 		(uuid "a5310a43-79d5-4c6c-ac0d-f55c46b060bf")
 	)
+	(label "TXD0"
+		(at 87.63 175.26 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ab768e03-a13d-4ff2-ab60-66bdcbce46df")
+	)
 	(label "IO19"
 		(at 77.47 139.7 0)
 		(effects
@@ -10347,6 +10962,16 @@
 				)
 			)
 		)
+	)
+	(label "+3.3V"
+		(at 64.77 172.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fb7548df-a1d9-48eb-a650-e27b0a36c345")
 	)
 	(label "+5V"
 		(at 34.29 162.56 180)
@@ -12001,7 +12626,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "PCM_Diode_SMD_AKL:D_SOD-123"
 			(at 110.49 146.05 0)
 			(effects
 				(font
@@ -12467,7 +13092,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "#inventree:RES SMD 620 OHM 0.1% 1/8W 0805")
 		(at 228.6 72.39 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -12477,7 +13102,7 @@
 		(fields_autoplaced yes)
 		(uuid "21ac72eb-9fc4-4e63-af59-55591e007132")
 		(property "Reference" "R2"
-			(at 231.14 71.1199 0)
+			(at 229.87 71.1199 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12486,7 +13111,7 @@
 			)
 		)
 		(property "Value" "620"
-			(at 231.14 73.6599 0)
+			(at 229.87 73.6599 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12494,8 +13119,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 226.822 72.39 90)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 228.6 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12521,11 +13146,92 @@
 				(hide yes)
 			)
 		)
-		(pin "1"
-			(uuid "d7a74321-f7c6-42b7-a5b6-0ab491bce9e6")
+		(property "Manufacturer_1" "Susumu"
+			(at 228.6 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN_1" "RG2012P-621-B-T5"
+			(at 228.6 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier_1_1" "DigiKey"
+			(at 228.6 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN_1_1" "408-RG2012P-621-B-T5CT-ND"
+			(at 228.6 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "InvenTree" "45"
+			(at 228.6 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part URL" "http://inventree.wildsystems.eu/part/45/"
+			(at 228.6 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Tolerance" "±0.1% %"
+			(at 228.6 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rated Power" "1/8W"
+			(at 228.6 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Temperature Range" "-55~155°C"
+			(at 228.6 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(pin "2"
-			(uuid "58281b3e-4429-4ad4-809c-1e7de7d3c9bb")
+			(uuid "dc3b1bf1-e860-4397-b02d-0da33e8aad14")
+		)
+		(pin "1"
+			(uuid "8bd3d2bd-8747-408e-b76d-abbe6bf24445")
 		)
 		(instances
 			(project ""
@@ -12797,6 +13503,86 @@
 			(project "watermeter"
 				(path "/606c32de-c78d-4f57-8623-12dddfc87e44"
 					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "MyParts:PogoPgm")
+		(at 74.93 175.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3471a32a-9c57-4f27-87d4-45ffef38607d")
+		(property "Reference" "J5"
+			(at 76.2 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PogoPgm"
+			(at 76.2 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MyFootprints:PogoPgm"
+			(at 76.2 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.tag-connect.com/wp-content/uploads/bsk-pdf-manager/2019/12/TC2030-IDC-NL-Datasheet-Rev-B.pdf"
+			(at 76.2 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Pogo connector pins"
+			(at 74.93 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "729db12a-5f57-445f-aa62-1537dabdb847")
+		)
+		(pin "5"
+			(uuid "57454a61-e714-4c46-9fac-c7e2e30e4dc1")
+		)
+		(pin "3"
+			(uuid "d1ae050e-51b4-4759-bb94-dd006b03f4f3")
+		)
+		(pin "4"
+			(uuid "45173b46-5589-4e4e-bdbd-98fae2f4b169")
+		)
+		(pin "2"
+			(uuid "558e835f-c118-4e59-9d88-41887b357f5d")
+		)
+		(pin "6"
+			(uuid "c32ec2f7-bdbd-4e87-ac34-21d21a00779e")
+		)
+		(instances
+			(project ""
+				(path "/606c32de-c78d-4f57-8623-12dddfc87e44"
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -13240,7 +14026,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "#inventree:RES SMD 620 OHM 0.1% 1/8W 0805")
 		(at 242.57 72.39 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -13250,7 +14036,7 @@
 		(fields_autoplaced yes)
 		(uuid "40d2fbef-6202-4dae-a394-c1bd5b426e33")
 		(property "Reference" "R4"
-			(at 245.11 71.1199 0)
+			(at 243.84 71.1199 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13259,7 +14045,7 @@
 			)
 		)
 		(property "Value" "620"
-			(at 245.11 73.6599 0)
+			(at 243.84 73.6599 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13267,8 +14053,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 240.792 72.39 90)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 242.57 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13294,11 +14080,92 @@
 				(hide yes)
 			)
 		)
-		(pin "1"
-			(uuid "df377f09-29d5-43e1-9cdf-7683e50f66d0")
+		(property "Manufacturer_1" "Susumu"
+			(at 242.57 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN_1" "RG2012P-621-B-T5"
+			(at 242.57 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier_1_1" "DigiKey"
+			(at 242.57 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN_1_1" "408-RG2012P-621-B-T5CT-ND"
+			(at 242.57 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "InvenTree" "45"
+			(at 242.57 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part URL" "http://inventree.wildsystems.eu/part/45/"
+			(at 242.57 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Tolerance" "±0.1% %"
+			(at 242.57 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rated Power" "1/8W"
+			(at 242.57 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Temperature Range" "-55~155°C"
+			(at 242.57 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(pin "2"
-			(uuid "34555ddb-ef77-40f9-a027-76fcc4719d26")
+			(uuid "b45c4ed2-6374-4d45-95a1-da1f6e241a21")
+		)
+		(pin "1"
+			(uuid "c164bcb5-fe6d-419d-b331-86f9f6c1d57a")
 		)
 		(instances
 			(project "watermeter"
@@ -14957,7 +15824,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "#inventree:RES SMD 620 OHM 0.1% 1/8W 0805")
 		(at 234.95 78.74 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -14967,7 +15834,7 @@
 		(fields_autoplaced yes)
 		(uuid "6e2fef27-4ba1-4ae2-b554-bebd2d9bffcd")
 		(property "Reference" "R3"
-			(at 237.49 77.4699 0)
+			(at 236.22 77.4699 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14976,7 +15843,7 @@
 			)
 		)
 		(property "Value" "620"
-			(at 237.49 80.0099 0)
+			(at 236.22 80.0099 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14984,8 +15851,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 233.172 78.74 90)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 234.95 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15011,11 +15878,92 @@
 				(hide yes)
 			)
 		)
+		(property "Manufacturer_1" "Susumu"
+			(at 234.95 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN_1" "RG2012P-621-B-T5"
+			(at 234.95 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier_1_1" "DigiKey"
+			(at 234.95 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN_1_1" "408-RG2012P-621-B-T5CT-ND"
+			(at 234.95 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "InvenTree" "45"
+			(at 234.95 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part URL" "http://inventree.wildsystems.eu/part/45/"
+			(at 234.95 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Tolerance" "±0.1% %"
+			(at 234.95 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rated Power" "1/8W"
+			(at 234.95 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Temperature Range" "-55~155°C"
+			(at 234.95 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
-			(uuid "648b96ea-a0f6-49d1-bf92-4bf72ce4e66e")
+			(uuid "2363df84-5b13-4b8e-88f8-245af1ebab4a")
 		)
 		(pin "2"
-			(uuid "dac8acf0-e0a2-49f0-8d36-1e9554e726f0")
+			(uuid "326b9fb4-5573-4802-9a88-8ba00b23c6ad")
 		)
 		(instances
 			(project "watermeter"
@@ -15801,12 +16749,13 @@
 			)
 		)
 		(property "Value" "Conn_01x08_Pin"
-			(at 26.67 182.626 0)
+			(at 40.132 172.212 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
+				(hide yes)
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical"
@@ -16691,7 +17640,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "PCM_Diode_SMD_AKL:D_SOD-123"
 			(at 54.61 146.05 0)
 			(effects
 				(font
@@ -19823,7 +20772,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C165948"
 			(at 41.91 82.55 0)
 			(effects
 				(font
@@ -20004,7 +20953,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "#inventree:RES SMD 620 OHM 0.1% 1/8W 0805")
 		(at 248.92 78.74 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -20030,8 +20979,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 247.142 78.74 90)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 248.92 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20057,11 +21006,92 @@
 				(hide yes)
 			)
 		)
-		(pin "1"
-			(uuid "65b932ae-c121-4729-bd04-68bbc016a3d9")
+		(property "Manufacturer_1" "Susumu"
+			(at 248.92 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN_1" "RG2012P-621-B-T5"
+			(at 248.92 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier_1_1" "DigiKey"
+			(at 248.92 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SPN_1_1" "408-RG2012P-621-B-T5CT-ND"
+			(at 248.92 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "InvenTree" "45"
+			(at 248.92 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part URL" "http://inventree.wildsystems.eu/part/45/"
+			(at 248.92 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Tolerance" "±0.1% %"
+			(at 248.92 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rated Power" "1/8W"
+			(at 248.92 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Temperature Range" "-55~155°C"
+			(at 248.92 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(pin "2"
-			(uuid "84650d21-578f-4118-96dc-4a208533b07e")
+			(uuid "61b7d528-6829-4f43-8a88-6b8337380369")
+		)
+		(pin "1"
+			(uuid "83da3078-69ac-4afc-9c01-3687ff6c018e")
 		)
 		(instances
 			(project "watermeter"

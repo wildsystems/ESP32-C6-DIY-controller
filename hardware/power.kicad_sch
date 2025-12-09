@@ -4,6 +4,9 @@
 	(generator_version "9.0")
 	(uuid "442c2187-9639-43a3-ab93-97cab3c85f0f")
 	(paper "A4")
+	(title_block
+		(rev "3")
+	)
 	(lib_symbols
 		(symbol "Connector:Screw_Terminal_01x02"
 			(pin_names
@@ -185,6 +188,113 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2085,6 +2195,12 @@
 		(uuid "7e4f340b-d858-4e73-85ce-5f24f6a47971")
 	)
 	(junction
+		(at 233.68 123.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7eccd553-ac0a-4ba8-a108-481b08f78516")
+	)
+	(junction
 		(at 167.64 107.95)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2157,6 +2273,12 @@
 		(uuid "e20e3516-cb08-46ab-bcd5-26bf86bac690")
 	)
 	(junction
+		(at 195.58 107.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ea1ab34a-4ddb-4742-9a1d-2bbb93acd29a")
+	)
+	(junction
 		(at 162.56 130.81)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2221,6 +2343,16 @@
 			(type default)
 		)
 		(uuid "1279ed86-1e4b-45a0-a38f-8b4150f465ae")
+	)
+	(wire
+		(pts
+			(xy 195.58 107.95) (xy 212.09 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "134575be-ca9f-4803-b479-5ec80cafc494")
 	)
 	(wire
 		(pts
@@ -2384,6 +2516,16 @@
 	)
 	(wire
 		(pts
+			(xy 233.68 123.19) (xy 238.76 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5aeec40c-01c7-48fb-86dc-186a4d5c86b2")
+	)
+	(wire
+		(pts
 			(xy 167.64 107.95) (xy 171.45 107.95)
 		)
 		(stroke
@@ -2454,7 +2596,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 107.95) (xy 212.09 107.95)
+			(xy 186.69 107.95) (xy 195.58 107.95)
 		)
 		(stroke
 			(width 0)
@@ -2674,7 +2816,7 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 123.19) (xy 238.76 123.19)
+			(xy 227.33 123.19) (xy 233.68 123.19)
 		)
 		(stroke
 			(width 0)
@@ -2925,7 +3067,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MyFootprints:FUSE-TH_L24.4-W9.4-P22.60"
+		(property "Footprint" "Fuse:Fuseholder_Cylinder-5x20mm_Schurter_0031_8201_Horizontal_Open"
 			(at 91.44 109.728 90)
 			(effects
 				(font
@@ -3403,7 +3545,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Digikey library:LED_0603"
+		(property "Footprint" "PCM_Resistor_SMD_AKL:R_0603_1608Metric"
 			(at 229.108 105.41 90)
 			(effects
 				(font
@@ -3602,6 +3744,140 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 195.58 107.95 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4720ca8a-3887-41f0-a200-5ebef092cd8f")
+		(property "Reference" "TP2"
+			(at 198.12 103.3779 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "5V"
+			(at 198.12 105.9179 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 200.66 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 200.66 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 195.58 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e4ff348d-538d-47bc-8008-531caf8b75c0")
+		)
+		(instances
+			(project "watermeter"
+				(path "/606c32de-c78d-4f57-8623-12dddfc87e44/e81e9ebb-b95f-4963-a7bf-ac73a3dd4d4b"
+					(reference "TP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 246.38 71.12 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "502908ed-4112-4aa7-809e-b4bb7ed93a47")
+		(property "Reference" "TP3"
+			(at 248.92 66.5479 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "3.3V"
+			(at 248.92 69.0879 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 251.46 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 251.46 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 246.38 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "81a2e651-fa54-4022-88e3-dfb1cea07fe5")
+		)
+		(instances
+			(project "watermeter"
+				(path "/606c32de-c78d-4f57-8623-12dddfc87e44/e81e9ebb-b95f-4963-a7bf-ac73a3dd4d4b"
+					(reference "TP3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:LED_Small")
 		(at 227.33 97.79 90)
 		(unit 1)
@@ -3771,6 +4047,73 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 233.68 123.19 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "697b1998-8ed4-4187-bfdb-1eca1e65e496")
+		(property "Reference" "TP4"
+			(at 236.22 118.6179 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 236.22 121.1579 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 238.76 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 238.76 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 233.68 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ec35f9da-3c29-4a35-beaf-909e158d6611")
+		)
+		(instances
+			(project "watermeter"
+				(path "/606c32de-c78d-4f57-8623-12dddfc87e44/e81e9ebb-b95f-4963-a7bf-ac73a3dd4d4b"
+					(reference "TP4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 246.38 82.55 180)
 		(unit 1)
@@ -3798,7 +4141,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Digikey library:LED_0603"
+		(property "Footprint" "PCM_Resistor_SMD_AKL:R_0603_1608Metric"
 			(at 248.158 82.55 90)
 			(effects
 				(font
@@ -3956,7 +4299,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+		(property "Footprint" "PCM_Package_TO_SOT_SMD_AKL:SOT-223-3_TabPin2"
 			(at 204.47 71.12 0)
 			(effects
 				(font
@@ -4267,6 +4610,73 @@
 			(project "watermeter"
 				(path "/606c32de-c78d-4f57-8623-12dddfc87e44/e81e9ebb-b95f-4963-a7bf-ac73a3dd4d4b"
 					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 99.06 107.95 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "904cb480-fcb2-4483-8556-e84e06e244e8")
+		(property "Reference" "TP1"
+			(at 101.6 103.3779 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "24V"
+			(at 101.6 105.9179 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 104.14 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 104.14 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 99.06 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f0493e27-4986-4d87-8613-03140c49e151")
+		)
+		(instances
+			(project ""
+				(path "/606c32de-c78d-4f57-8623-12dddfc87e44/e81e9ebb-b95f-4963-a7bf-ac73a3dd4d4b"
+					(reference "TP1")
 					(unit 1)
 				)
 			)
@@ -4991,7 +5401,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MyFootprints:PWRM-TH_K78XX-500R3"
+		(property "Footprint" "PCM_Package_TO_SOT_THT_AKL:TO-220-3_Vertical"
 			(at 179.07 107.95 0)
 			(effects
 				(font
@@ -5430,7 +5840,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
 			(at 114.3 66.675 0)
 			(effects
 				(font

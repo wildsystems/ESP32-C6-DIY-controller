@@ -137,8 +137,8 @@
         "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.3,
         "min_track_width": 0.0,
-        "min_via_annular_width": 0.1,
-        "min_via_diameter": 0.5,
+        "min_via_annular_width": 0.2,
+        "min_via_diameter": 0.4,
         "solder_mask_to_copper_clearance": 0.005,
         "use_height_for_length_calcs": true
       },
@@ -454,6 +454,7 @@
       "single_global_label": "ignore",
       "unannotated": "error",
       "unconnected_wire_endpoint": "warning",
+      "undefined_netclass": "error",
       "unit_value_mismatch": "error",
       "unresolved_variable": "error",
       "wire_dangling": "error"
@@ -461,7 +462,9 @@
   },
   "libraries": {
     "pinned_footprint_libs": [],
-    "pinned_symbol_libs": []
+    "pinned_symbol_libs": [
+      "#inventree"
+    ]
   },
   "meta": {
     "filename": "watermeter.kicad_pro",
@@ -488,7 +491,7 @@
         "wire_width": 6
       },
       {
-        "clearance": 0.2,
+        "clearance": 3.0,
         "line_style": 0,
         "name": "HP",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
@@ -498,12 +501,10 @@
         "wire_width": 15
       },
       {
-        "clearance": 0.2,
         "name": "NTC",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
         "wire_width": 15
       },
       {
@@ -648,7 +649,7 @@
           "group_by": true,
           "label": "DNP",
           "name": "${DNP}",
-          "show": true
+          "show": false
         },
         {
           "group_by": true,
@@ -660,7 +661,7 @@
           "group_by": true,
           "label": "Exclude from Board",
           "name": "${EXCLUDE_FROM_BOARD}",
-          "show": true
+          "show": false
         },
         {
           "group_by": false,
@@ -678,7 +679,7 @@
           "group_by": false,
           "label": "MP",
           "name": "MP",
-          "show": true
+          "show": false
         },
         {
           "group_by": true,
@@ -786,6 +787,60 @@
           "group_by": false,
           "label": "Sim.Type",
           "name": "Sim.Type",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SPN_1_1",
+          "name": "SPN_1_1",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Part URL",
+          "name": "Part URL",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Rated Power",
+          "name": "Rated Power",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Supplier_1_1",
+          "name": "Supplier_1_1",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Temperature Range",
+          "name": "Temperature Range",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Tolerance",
+          "name": "Tolerance",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "InvenTree",
+          "name": "InvenTree",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MPN_1",
+          "name": "MPN_1",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer_1",
+          "name": "Manufacturer_1",
           "show": false
         }
       ],
