@@ -1,9 +1,0 @@
-[submodule "ReflowOven/components/ws-wifi-manager"]
-	path = ReflowOven/components/ws-wifi-manager
-	url = git@github.com:wildsystems/ws-wifi-manager.git
-[submodule "ReflowOven/components/ws-dns-manager"]
-	path = ReflowOven/components/ws-dns-manager
-	url = git@github.com:wildsystems/ws-dns-manager.git
-[submodule "ReflowOven/components/ws-pid-controller"]
-	path = ReflowOven/components/ws-pid-controller
-	url = git@github.com:wildsystems/ws-pid-controller
