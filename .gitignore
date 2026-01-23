@@ -42,3 +42,4 @@ fp-info-cache
 *.raw
 .svg2shenzhen-cache
 *backups*
+production
