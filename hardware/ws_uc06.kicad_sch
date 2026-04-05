@@ -11142,7 +11142,6 @@
 	)
 	(label "IO1"
 		(at 212.09 60.96 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11151,7 +11150,7 @@
 		)
 		(uuid "3a165038-eeb8-422d-a7d7-34ffe12b9a63")
 		(property "Netclass" "NTC"
-			(at 212.09 62.23 0)
+			(at 221.234 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11265,7 +11264,6 @@
 	)
 	(label "IO3"
 		(at 212.09 26.67 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11274,7 +11272,7 @@
 		)
 		(uuid "518fbcbc-eff6-4b5d-870c-5f4fa76e1d59")
 		(property "Netclass" "NTC"
-			(at 212.09 27.94 0)
+			(at 221.234 25.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11630,7 +11628,7 @@
 		)
 		(uuid "c8e3623a-ad85-4be6-b6b6-cadf2f0db910")
 		(property "Netclass" "NTC"
-			(at 212.09 49.53 0)
+			(at 222.25 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11719,7 +11717,7 @@
 		)
 		(uuid "f3b78117-d88f-47d2-b4a0-94ff9ae06bb8")
 		(property "Netclass" "NTC"
-			(at 212.09 38.1 0)
+			(at 222.504 37.084 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19643,7 +19641,7 @@
 			)
 		)
 		(instances
-			(project "watermeter"
+			(project "ws_uc06"
 				(path "/606c32de-c78d-4f57-8623-12dddfc87e44"
 					(page "2")
 				)
